@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+
+        <Style id="redLine">
+            <LineStyle>
+                <color>ff0000ff</color> <!-- Red -->
+                <width>2</width>
+            </LineStyle>
+        </Style>
+        
+        <Placemark>
+            <name>My Location</name>
+            <Point>
+                <coordinates>85.324,27.7172,0</coordinates>
+            </Point>
+        </Placemark>
+        
+            <Placemark>
+                <name>13.224.163.48 (None, United States)</name>
+                <Point>
+                    <coordinates>-97.822,37.751,0</coordinates>
+                </Point>
+            </Placemark>
+            
+            <Placemark>
+                <styleUrl>#redLine</styleUrl>
+                <LineString>
+                    <coordinates>
+                        85.324,27.7172,0 -97.822,37.751,0
+                    </coordinates>
+                </LineString>
+            </Placemark>
+            
+            <Placemark>
+                <name>34.211.188.136 (Boardman, United States)</name>
+                <Point>
+                    <coordinates>-119.705,45.8401,0</coordinates>
+                </Point>
+            </Placemark>
+            
+            <Placemark>
+                <styleUrl>#redLine</styleUrl>
+                <LineString>
+                    <coordinates>
+                        85.324,27.7172,0 -119.705,45.8401,0
+                    </coordinates>
+                </LineString>
+            </Placemark>
+            
+            <Placemark>
+                <name>52.36.112.141 (Boardman, United States)</name>
+                <Point>
+                    <coordinates>-119.705,45.8401,0</coordinates>
+                </Point>
+            </Placemark>
+            
+            <Placemark>
+                <styleUrl>#redLine</styleUrl>
+                <LineString>
+                    <coordinates>
+                        85.324,27.7172,0 -119.705,45.8401,0
+                    </coordinates>
+                </LineString>
+            </Placemark>
+            
+            <Placemark>
+                <name>13.89.178.27 (Des Moines, United States)</name>
+                <Point>
+                    <coordinates>-93.6127,41.6015,0</coordinates>
+                </Point>
+            </Placemark>
+            
+            <Placemark>
+                <styleUrl>#redLine</styleUrl>
+                <LineString>
+                    <coordinates>
+                        85.324,27.7172,0 -93.6127,41.6015,0
+                    </coordinates>
+                </LineString>
+            </Placemark>
+            </Document>
+</kml>
